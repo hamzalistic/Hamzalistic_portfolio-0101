@@ -27,7 +27,7 @@ function Navbar(){
 
       <div className="flex flex-1 items-center justify-center sm:items-stretch sm:justify-start">
         <div className="flex shrink-0 items-center">
-          <img className="h-8 w-auto text-white rounded-xl" src="public\Author .jpg" alt="Your Company" />
+          <img className="h-8 w-auto text-white rounded-xl" src="C:/Users/HAMZALISTIC/Desktop/myAPP/public/Author .jpg" alt="Your Company" />
         </div>
         <div className="hidden sm:ml-6 sm:block">
           <div className="flex space-x-4">
